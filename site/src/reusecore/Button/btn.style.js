@@ -1,5 +1,6 @@
 import styled, { css } from "styled-components";
 const ButtonStyle = styled.button` 
+    box-sizing: border-box;
     cursor: pointer;
     display: inline-flex;
     align-items: center;
@@ -15,9 +16,12 @@ const ButtonStyle = styled.button`
     -webkit-transition: 450ms all;
     transition: 450ms all;
     position: relative;
-    color: ${props => props.theme.white };
+    color: ${props => props.theme.white || "buttontext"};
     background-color: #00B39F;
     z-index: 999;
+    &:visited {
+        color: ${props => props.theme.white || "buttontext"};
+    }
     &:hover,
     &:focus {
         color: white;
