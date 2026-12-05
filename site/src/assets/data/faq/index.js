@@ -45,7 +45,7 @@ const data = {
 //       category: "Meshery Playground",
 //       answer: `
 // - Yes, Meshery is a Cloud Native Computing Foundation (CNCF) project and is licensed under Apache v2.
-// - As the extensible cloud native manager, Meshery is a pluggable platform, offering multiple extension points within which users and partners (ISVs) can customize and extend Meshery's functionality under the same or different license(s), offering commercial and non-commericial extensions.
+// - As the extensible cloud native manager, Meshery is a pluggable platform, offering multiple extension points within which users and partners (ISVs) can customize and extend Meshery's functionality under the same or different license(s), offering commercial and non-commercial extensions.
 //       `,
 //     },
     {
