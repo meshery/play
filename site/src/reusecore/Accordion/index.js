@@ -12,7 +12,7 @@ import {
 } from "./accordion.style";
 
 const Accordion = ({ className, children, allowZeroExpanded, allowMultipleExpanded }) => {
-  // Add all classs to an array
+  // Add all classes to an array
   const addAllClasses = ["reusecore__accordion"];
 
   // className prop checking
@@ -32,7 +32,7 @@ const Accordion = ({ className, children, allowZeroExpanded, allowMultipleExpand
 };
 
 const AccordionItem = ({ className, children }) => {
-  // Add all classs to an array
+  // Add all classes to an array
   const addAllClasses = ["accordion__item"];
 
   // className prop checking
@@ -48,7 +48,7 @@ const AccordionItem = ({ className, children }) => {
 };
 
 const AccordionTitle = ({ className, children }) => {
-  // Add all classs to an array
+  // Add all classes to an array
   const addAllClasses = ["accordion__header"];
 
   // className prop checking
@@ -64,7 +64,7 @@ const AccordionTitle = ({ className, children }) => {
 };
 
 const AccordionBody = ({ className, children }) => {
-  // Add all classs to an array
+  // Add all classes to an array
   const addAllClasses = ["accordion__body"];
 
   // className prop checking
