@@ -87,8 +87,7 @@ const App = () => {
                   <Button
                 className="continue-btn open-playground-btn"
                 style={{ background: "rgb(235, 192, 23)",
-                  textTransform: "none", margin: "auto", display: "block", marginTop: "3rem" }}
-                role="button"
+                  textTransform: "none", margin: "auto", display: "flex", width: "fit-content", marginTop: "3rem" }}
                 url="https://playground.meshery.io"
               >
                 Launch ↗
