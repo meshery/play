@@ -99,7 +99,7 @@ const ResourcesSection = () => {
             Interactive tutorials to increase your cloud native knowledge.
           </CardDescription>
           <Spacer />
-          <Button url="https://docs.meshery.io/guides/tutorials" style={{ color: "rgb(255,255,255)" }}> Tutorials</Button>
+          <Button url="https://docs.meshery.io/guides/tutorials">Tutorials</Button>
         </Card>
 
         {/* <Card>
@@ -130,7 +130,7 @@ const ResourcesSection = () => {
           Reusable designs and templates for Cloud Native Infrastructure.
           </CardDescription>
           <Spacer />
-          <Button url="https://meshery.io/catalog" style={{ color: "rgb(255,255,255)"}}>Learn More</Button>
+          <Button url="https://meshery.io/catalog">Learn More</Button>
         </Card>
       </CardGrid>
     </Container>

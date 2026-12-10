@@ -12,16 +12,16 @@ const ButtonStyle = styled.button`
     min-width: 170px;
     padding: 14px;
     border-radius: 5px;
-    -webkit-transition: 450ms all;
-    transition: 450ms all;
+    -webkit-transition: background-color 200ms ease-in-out, box-shadow 200ms ease-in-out, transform 150ms ease-out;
+    transition: background-color 200ms ease-in-out, box-shadow 200ms ease-in-out, transform 150ms ease-out;
     position: relative;
-    color: ${props => props.theme.white };
+    color: #363537;
     background-color: #00B39F;
     z-index: 999;
     &:hover,
-    &:focus {
-        color: white;
-        background: ${props => props.theme.activeColor}; 
+    &:focus-visible {
+        color: #363537;
+        background-color: ${props => props.theme.activeColor};
         box-shadow: 0 2px 10px ${props => props.theme.whiteFourToBlackFour};
     }
     &:active{
@@ -39,7 +39,10 @@ const ButtonStyle = styled.button`
         background: transparent;
         border: 2px solid ${props => props.theme.whiteToBlack};
         color: ${props => props.theme.whiteToBlack};
-        &:hover{
+        &:hover,
+        &:focus-visible{
+            background: transparent;
+            color: ${props => props.theme.whiteToBlack};
             box-shadow: 0 2px 10px ${props.theme.whiteFourToBlackFour};
         }
         &:active{
