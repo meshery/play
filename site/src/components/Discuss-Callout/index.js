@@ -14,7 +14,7 @@ const DiscussCallout = () => {
                 <div className="section-title">
                   <h2>Join the Conversation</h2>
                   <p>Ask questions, find answers and share knowledge on one of our discussion forums</p>
-                  <button><img className="logo" alt="Discussions Forum" src={Discuss} /></button>
+                  <span className="discuss-logo"><img className="logo" alt="Discussions Forum" src={Discuss} /></span>
                 </div>
               </div>
             </a>
