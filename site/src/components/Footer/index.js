@@ -159,7 +159,7 @@ const Footer = () => {
             <li>
               <a
                 className="category-link"
-                href="https://www.youtube.com/mesheryio?sub_confirmation=1"
+                href="https://www.youtube.com/@mesheryio?sub_confirmation=1"
               >
                 <img src={YoutubeIcon} alt="Youtube Icon" />
                 Youtube
