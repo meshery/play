@@ -46,8 +46,12 @@ const FaqSectionWrapper = styled.section`
         padding-right: 3rem;
       }
       > div {
-        &:focus {
+        &:focus:not(:focus-visible) {
           outline: none;
+        }
+        &:focus-visible {
+          outline: 2px solid #1E2117;
+          outline-offset: -3px;
         }
       }
     }

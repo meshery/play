@@ -51,7 +51,7 @@ const App = () => {
             <div>
               <Button
                 className="continue-btn open-playground-btn"
-                style={{ background: "rgb(235, 192, 23)", textTransform: "none" }}
+                style={{ background: "rgb(235, 192, 23)", color: "#1E2117", textTransform: "none" }}
                 role="button"
                 onClick={openModal}
               >
@@ -86,7 +86,7 @@ const App = () => {
                   {/* <VendorSelection /> */}
                   <Button
                 className="continue-btn open-playground-btn"
-                style={{ background: "rgb(235, 192, 23)",
+                style={{ background: "rgb(235, 192, 23)", color: "#1E2117",
                   textTransform: "none", margin: "auto", display: "block", marginTop: "3rem" }}
                 role="button"
                 url="https://playground.meshery.io"

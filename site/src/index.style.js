@@ -146,6 +146,11 @@ export const GlobalStyle = createGlobalStyle`
   section{
     position: relative;
   }
+
+  :where(a, button, input, select, textarea, summary, [tabindex]:not([tabindex="-1"])):focus-visible {
+    outline: 2px solid ${({ theme }) => theme.text};
+    outline-offset: 3px;
+  }
 `;
 
 
@@ -155,6 +160,17 @@ export const lightTheme = {
   toggleBorder: '#FFF',
   background: '#363537',
   btn: '#FFF',
+  white: '#FFFFFF',
+  black: '#1E2117',
+  activeColor: '#00D3A9',
+  secondaryColor: '#00B39F',
+  caribbeanGreenColor: '#00D3A9',
+  highlightColor: '#EBC017',
+  saffronColor: '#EBC017',
+  lightGrey: '#E6E6E6',
+  whiteToBlack: '#363537',
+  whiteFourToBlackFour: 'rgba(0, 0, 0, 0.25)',
+  blackFourToWhiteFour: 'rgba(0, 0, 0, 0.2)',
   zIndex: {
     navbar: 1000,
   },
@@ -165,6 +181,17 @@ export const darkTheme = {
   toggleBorder: '#6B8096',
   background: '#999',
   btn: '#1E2117',
+  white: '#FFFFFF',
+  black: '#1E2117',
+  activeColor: '#00D3A9',
+  secondaryColor: '#00B39F',
+  caribbeanGreenColor: '#00D3A9',
+  highlightColor: '#EBC017',
+  saffronColor: '#EBC017',
+  lightGrey: '#363537',
+  whiteToBlack: '#FAFAFA',
+  whiteFourToBlackFour: 'rgba(255, 255, 255, 0.25)',
+  blackFourToWhiteFour: 'rgba(255, 255, 255, 0.2)',
   zIndex: {
     navbar: 1000,
   },
