@@ -287,7 +287,7 @@ Meshery uses eslint to maintain code consistency.
 All contributors are invited to review pull requests. See this short video on [how to review a pull request](https://www.youtube.com/watch?v=isLfo7jfE6g&feature=youtu.be).
 
 # New to Git?
-Resources: https://lab.github.com and https://try.github.com/
+Resources: [GitHub Skills](https://skills.github.com/) and [Git and GitHub learning resources](https://docs.github.com/en/get-started/start-your-journey/git-and-github-learning-resources)
 
 ### Stargazers
 
