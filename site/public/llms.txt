@@ -1,0 +1,37 @@
+# Meshery Playground
+
+> The Cloud Native Playground for Kubernetes and all CNCF projects — a hosted, zero-setup environment to explore cloud native infrastructure visually and collaboratively.
+
+Meshery Playground (`https://play.meshery.io/`) provides interactive access to Cloud Native Computing Foundation (CNCF) graduated, incubation, and sandbox projects alongside popular open source tools.
+
+Key playground details:
+- A free user account is required to access the hosted playground so live Kubernetes clusters remain protected.
+- Designs created in the hosted playground are saved to your user account and persist across sessions and other Meshery deployments.
+- Hosted playground Kubernetes clusters are reset daily; deployments are cleared on reset, while saved designs remain intact.
+- Kubernetes cluster connections added by a user are private by default and are only accessible to other team members when explicitly shared via Environments and Workspaces.
+
+## Playground & Getting Started
+- [Launch Meshery Playground](https://playground.meshery.io): Open the hosted Meshery Playground environment in your browser.
+- [Meshery Play Website](https://play.meshery.io): Main landing page with playground access, learning resources, and FAQs.
+- [Meshery Documentation](https://docs.meshery.io/): Official Meshery documentation, architecture guides, and references.
+- [Run Meshery](https://meshery.io/#getting-started): Deploy and run your own Meshery instance.
+- [Meshery Features](https://meshery.io/features): Overview of Meshery's visual and collaborative cloud native management capabilities.
+- [Meshery Integrations](https://meshery.io/integrations): Supported CNCF and cloud native project integrations.
+
+## Learning & Catalog
+- [Interactive Tutorials](https://docs.meshery.io/guides/tutorials): Hands-on tutorials to build cloud native knowledge directly in the browser.
+- [Meshery Catalog](https://meshery.io/catalog): Reusable designs and templates for cloud native infrastructure.
+- [Remote Provider Permissions](https://docs.meshery.io/extensibility/authorization): Authorization model for sharing Kubernetes cluster connections via Environments and Workspaces.
+
+## Community & Support
+- [Meshery Community](https://meshery.io/community): Join the Meshery open source community and contributor ecosystem.
+- [Discussion Forum](https://discuss.meshery.io): Ask questions, find answers, and share knowledge.
+- [Meshery Slack](https://slack.meshery.io/): Real-time community chat on Slack.
+- [Community Calendar](https://meshery.io/calendar): Weekly community meetings and events.
+- [Recognition Program](https://meshery.io/community/badges): Community contributor badges and recognition.
+- [Mailing Lists](https://meshery.io/subscribe): Subscribe to Meshery community updates.
+
+## Source & Project Links
+- [Meshery Play GitHub Repository](https://github.com/meshery/play): Source code and issue tracker for play.meshery.io.
+- [Docker Hub](https://hub.docker.com/u/meshery/): Official Meshery container images.
+- [Code of Conduct](https://github.com/meshery/meshery/blob/master/CODE_OF_CONDUCT.md): Community code of conduct.
