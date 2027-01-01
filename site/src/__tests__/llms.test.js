@@ -67,6 +67,8 @@ describe("/llms.txt static contract", () => {
   });
 
   test("is copied into site/build/llms.txt when production build exists", () => {
+    // Build-parity coverage is conditional on an existing production build
+    // (e.g., local runs after `npm run build`); skip when site/build is absent.
     if (!fs.existsSync(buildDir)) {
       return;
     }

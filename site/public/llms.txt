@@ -1,6 +1,6 @@
 # Meshery Playground
 
-> The Cloud Native Playground for Kubernetes and all CNCF projects — a hosted, zero-setup environment to explore cloud native infrastructure visually and collaboratively.
+> The Cloud Native Playground for Kubernetes and all CNCF projects - a hosted, zero-setup environment to explore cloud native infrastructure visually and collaboratively.
 
 Meshery Playground (`https://play.meshery.io/`) provides interactive access to Cloud Native Computing Foundation (CNCF) graduated, incubation, and sandbox projects alongside popular open source tools.
 
