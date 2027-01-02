@@ -74,7 +74,7 @@ const FaqSectionWrapper = styled.section`
   div.faqbutton {
     text-align: center;
 
-    button.faqbutton {
+    button.faqbutton, a.faqbutton {
       margin-bottom: 1.25rem;
     }
   }

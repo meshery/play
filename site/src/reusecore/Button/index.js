@@ -5,32 +5,53 @@ import BtnStyle from "./btn.style";
 const Button = ({
   className,
   children,
+  url,
+  external,
+  icon,
+  title,
+  upperCase,
+  as,
+  onClick,
   ...props
-
 }) => {
   const addClasses = ["appion__btn"];
   if (className) {
     addClasses.push(className);
   }
 
-  const initalButton =
-    <BtnStyle
-      className={addClasses.join(" ")}{...props}
-      onClick={props.onClick}>
+  const content = (
+    <>
       {children}
-      {props.icon ? <img src={props.icon} alt={props.title} /> : <> </>}
-      {props.title}
-    </BtnStyle>;
+      {icon ? <img src={icon} alt={title || ""} /> : <> </>}
+      {title}
+    </>
+  );
 
+  if (url) {
+    return (
+      <BtnStyle
+        as="a"
+        href={url}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={addClasses.join(" ")}
+        onClick={onClick}
+        {...props}
+      >
+        {content}
+      </BtnStyle>
+    );
+  }
 
   return (
-    <React.Fragment>
-      {
-        props.url ?
-          (<a href={props.url} target="_blank" rel="noopener noreferrer">{initalButton}</a>)
-          : initalButton
-      }
-    </React.Fragment>
+    <BtnStyle
+      as={as}
+      className={addClasses.join(" ")}
+      onClick={onClick}
+      {...props}
+    >
+      {content}
+    </BtnStyle>
   );
 };
 
