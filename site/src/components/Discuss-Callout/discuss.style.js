@@ -70,7 +70,8 @@ const DiscussWrapper = styled.div`
         }
     }
 
-    button{
+    .discuss-logo{
+        display: inline-block;
         color: #1E2117;
         padding: 0.2em 1em;
         border: 2px solid;
@@ -119,7 +120,7 @@ const DiscussWrapper = styled.div`
                         }
                     }
                 }
-                button {
+                .discuss-logo {
                     padding: 0;
                 }
             }
